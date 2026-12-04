@@ -10,7 +10,7 @@ load_dotenv(RAIZ / ".env")
 
 URL_SISTEMAS = os.getenv("NIMBUS_SISTEMAS_URL", "http://localhost:8100")
 URL_DIRETORIO_MCP = os.getenv("NIMBUS_DIRETORIO_URL", "http://localhost:8765/mcp")
-MODELO = os.getenv("MODELO_AGENTE", "gemini-2.5-flash")
+MODELO = os.getenv("MODELO_AGENTE", "gemini-3.5-flash-lite")
 CAMINHO_POLITICA = RAIZ / "dados" / "politica.json"
 CAMINHO_BANCO = Path(os.getenv("ESTEIRA_BANCO", RAIZ / "var" / "esteira.db"))
 CAMINHO_SESSOES = Path(os.getenv("ESTEIRA_SESSOES", RAIZ / "var" / "sessoes.db"))

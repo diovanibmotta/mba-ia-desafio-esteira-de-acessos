@@ -84,7 +84,7 @@ copy .env.example .env      # preencha GOOGLE_API_KEY
 uv sync
 ```
 
-Variáveis do `.env`: `GOOGLE_API_KEY` (obrigatória), `MODELO_AGENTE` (padrão `gemini-2.5-flash`), e opcionais `NIMBUS_SISTEMAS_URL`, `NIMBUS_DIRETORIO_URL`, `ESTEIRA_PORTA`. A cota gratuita é diária e por modelo: use um modelo para desenvolver e outro para validar.
+Variáveis do `.env`: `GOOGLE_API_KEY` (obrigatória), `MODELO_AGENTE` (padrão `gemini-3.5-flash-lite`), e opcionais `NIMBUS_SISTEMAS_URL`, `NIMBUS_DIRETORIO_URL`, `ESTEIRA_PORTA`. A cota gratuita é diária e por modelo: use um modelo para desenvolver e outro para validar.
 
 Em três terminais, a partir da raiz do projeto:
 
